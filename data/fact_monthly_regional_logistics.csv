@@ -1,0 +1,1049 @@
+logistics_key,month_date_key,market,order_region,order_country,total_order,total_late_order,total_sales
+1,20150101,LATAM,Caribbean,Barbados,3,2,716.65
+2,20150101,LATAM,Caribbean,Cuba,121,58,27351.16
+3,20150101,LATAM,Caribbean,Haití,19,10,4692.65
+4,20150101,LATAM,Caribbean,Jamaica,7,2,837.1
+5,20150101,LATAM,Caribbean,Martinica,5,2,1716.22
+6,20150101,LATAM,Caribbean,República Dominicana,140,79,31608.91
+7,20150101,LATAM,Central America,Costa Rica,2,2,979.23
+8,20150101,LATAM,Central America,El Salvador,152,79,42480.98
+9,20150101,LATAM,Central America,Guatemala,75,37,21915.58
+10,20150101,LATAM,Central America,Honduras,110,60,23076.06
+11,20150101,LATAM,Central America,México,444,257,112942.79
+12,20150101,LATAM,Central America,Nicaragua,107,65,30148.04
+13,20150101,LATAM,Central America,Panamá,51,25,13275.34
+14,20150101,LATAM,South America,Argentina,64,28,17481.52
+15,20150101,LATAM,South America,Bolivia,15,7,3541.54
+16,20150101,LATAM,South America,Brasil,254,126,67107.24
+17,20150101,LATAM,South America,Chile,33,19,9457.75
+18,20150101,LATAM,South America,Colombia,89,51,22273.3
+19,20150101,LATAM,South America,Ecuador,14,9,2186.89
+20,20150101,LATAM,South America,Paraguay,5,1,2131.69
+21,20150101,LATAM,South America,Perú,32,22,8632.94
+22,20150101,LATAM,South America,Surinam,1,0,64.9
+23,20150101,LATAM,South America,Uruguay,6,1,1693.13
+24,20150101,LATAM,South America,Venezuela,38,21,10894.89
+25,20150201,LATAM,Caribbean,Barbados,5,2,1305.38
+26,20150201,LATAM,Caribbean,Cuba,148,75,39943.33
+27,20150201,LATAM,Caribbean,Guadalupe,3,2,465.58
+28,20150201,LATAM,Caribbean,Haití,10,8,2140.89
+29,20150201,LATAM,Caribbean,Jamaica,8,2,2249.71
+30,20150201,LATAM,Caribbean,República Dominicana,129,82,32422.33
+31,20150201,LATAM,Caribbean,Trinidad y Tobago,7,3,845.95
+32,20150201,LATAM,Central America,Costa Rica,1,0,10.0
+33,20150201,LATAM,Central America,El Salvador,112,59,29961.92
+34,20150201,LATAM,Central America,Guatemala,87,45,24085.68
+35,20150201,LATAM,Central America,Honduras,100,54,29695.47
+36,20150201,LATAM,Central America,México,379,212,100317.17
+37,20150201,LATAM,Central America,Nicaragua,105,61,24949.61
+38,20150201,LATAM,Central America,Panamá,55,24,13659.22
+39,20150201,LATAM,South America,Argentina,87,51,19068.14
+40,20150201,LATAM,South America,Bolivia,10,6,2159.71
+41,20150201,LATAM,South America,Brasil,194,104,49014.61
+42,20150201,LATAM,South America,Chile,21,11,6082.94
+43,20150201,LATAM,South America,Colombia,50,24,11222.58
+44,20150201,LATAM,South America,Ecuador,7,5,907.67
+45,20150201,LATAM,South America,Guyana,3,3,879.65
+46,20150201,LATAM,South America,Paraguay,2,2,166.1
+47,20150201,LATAM,South America,Perú,31,17,7102.84
+48,20150201,LATAM,South America,Uruguay,1,1,4.6
+49,20150201,LATAM,South America,Venezuela,30,18,5889.13
+50,20150301,LATAM,Caribbean,Barbados,10,6,2116.9
+51,20150301,LATAM,Caribbean,Cuba,121,71,36679.89
+52,20150301,LATAM,Caribbean,Guadalupe,2,1,717.45
+53,20150301,LATAM,Caribbean,Haití,16,9,2983.55
+54,20150301,LATAM,Caribbean,Jamaica,4,2,1407.79
+55,20150301,LATAM,Caribbean,Martinica,10,5,4275.6
+56,20150301,LATAM,Caribbean,República Dominicana,134,76,34721.34
+57,20150301,LATAM,Caribbean,Trinidad y Tobago,5,3,1587.71
+58,20150301,LATAM,Central America,Costa Rica,3,1,732.05
+59,20150301,LATAM,Central America,El Salvador,133,80,36516.94
+60,20150301,LATAM,Central America,Guatemala,75,41,17698.78
+61,20150301,LATAM,Central America,Honduras,115,61,31461.13
+62,20150301,LATAM,Central America,México,496,273,120112.05
+63,20150301,LATAM,Central America,Nicaragua,115,63,28162.96
+64,20150301,LATAM,Central America,Panamá,76,32,17895.49
+65,20150301,LATAM,South America,Argentina,72,47,18906.54
+66,20150301,LATAM,South America,Bolivia,1,1,2.0
+67,20150301,LATAM,South America,Brasil,224,116,53207.94
+68,20150301,LATAM,South America,Chile,26,16,6770.89
+69,20150301,LATAM,South America,Colombia,69,36,18332.04
+70,20150301,LATAM,South America,Ecuador,7,4,3244.45
+71,20150301,LATAM,South America,Guayana Francesa,1,1,411.98
+72,20150301,LATAM,South America,Paraguay,1,1,3.6
+73,20150301,LATAM,South America,Perú,25,9,4468.71
+74,20150301,LATAM,South America,Uruguay,8,4,1241.57
+75,20150301,LATAM,South America,Venezuela,32,19,9765.05
+76,20150401,LATAM,Caribbean,Cuba,118,60,31164.4
+77,20150401,LATAM,Caribbean,Haití,28,17,6518.81
+78,20150401,LATAM,Caribbean,Jamaica,3,0,963.08
+79,20150401,LATAM,Caribbean,Martinica,4,0,68.19
+80,20150401,LATAM,Caribbean,República Dominicana,110,55,22875.58
+81,20150401,LATAM,Caribbean,Trinidad y Tobago,5,3,1642.62
+82,20150401,LATAM,Central America,El Salvador,141,80,42691.09
+83,20150401,LATAM,Central America,Guatemala,106,53,24471.85
+84,20150401,LATAM,Central America,Honduras,147,89,45984.99
+85,20150401,LATAM,Central America,México,463,245,125294.64
+86,20150401,LATAM,Central America,Nicaragua,105,52,30784.34
+87,20150401,LATAM,Central America,Panamá,83,47,20864.06
+88,20150401,LATAM,South America,Argentina,59,37,17923.14
+89,20150401,LATAM,South America,Bolivia,5,3,324.29
+90,20150401,LATAM,South America,Brasil,179,95,44510.92
+91,20150401,LATAM,South America,Chile,24,16,6343.72
+92,20150401,LATAM,South America,Colombia,42,18,9035.61
+93,20150401,LATAM,South America,Ecuador,16,9,5481.05
+94,20150401,LATAM,South America,Paraguay,3,2,720.45
+95,20150401,LATAM,South America,Perú,34,24,7489.58
+96,20150401,LATAM,South America,Uruguay,2,1,17.99
+97,20150401,LATAM,South America,Venezuela,33,21,5532.06
+98,20150501,Europe,Northern Europe,Reino Unido,12,7,2197.86
+99,20150501,Europe,Northern Europe,Suecia,1,1,309.28
+100,20150501,Europe,Southern Europe,España,2,2,663.5
+101,20150501,Europe,Southern Europe,Italia,2,1,471.87
+102,20150501,Europe,Western Europe,Alemania,9,4,2169.18
+103,20150501,Europe,Western Europe,Francia,12,8,3274.74
+104,20150501,Europe,Western Europe,Países Bajos,3,2,411.68
+105,20150501,LATAM,Caribbean,Barbados,4,3,1813.0
+106,20150501,LATAM,Caribbean,Cuba,97,52,27306.56
+107,20150501,LATAM,Caribbean,Haití,14,5,4387.33
+108,20150501,LATAM,Caribbean,Jamaica,6,5,1904.93
+109,20150501,LATAM,Caribbean,Martinica,3,1,317.78
+110,20150501,LATAM,Caribbean,República Dominicana,112,56,30943.72
+111,20150501,LATAM,Caribbean,Trinidad y Tobago,3,3,326.47
+112,20150501,LATAM,Central America,Belice,2,1,414.48
+113,20150501,LATAM,Central America,El Salvador,81,43,20657.56
+114,20150501,LATAM,Central America,Guatemala,110,58,26724.87
+115,20150501,LATAM,Central America,Honduras,113,63,24026.78
+116,20150501,LATAM,Central America,México,383,221,91737.32
+117,20150501,LATAM,Central America,Nicaragua,78,48,19822.85
+118,20150501,LATAM,Central America,Panamá,59,29,9724.46
+119,20150501,LATAM,South America,Argentina,47,18,11591.1
+120,20150501,LATAM,South America,Bolivia,9,6,2059.29
+121,20150501,LATAM,South America,Brasil,478,258,133855.08
+122,20150501,LATAM,South America,Chile,23,14,4473.94
+123,20150501,LATAM,South America,Colombia,50,20,10003.43
+124,20150501,LATAM,South America,Ecuador,6,5,1536.15
+125,20150501,LATAM,South America,Paraguay,1,1,6.52
+126,20150501,LATAM,South America,Perú,18,10,3504.67
+127,20150501,LATAM,South America,Uruguay,5,4,1233.05
+128,20150501,LATAM,South America,Venezuela,33,20,5313.68
+129,20150601,Europe,Northern Europe,Dinamarca,17,5,5812.45
+130,20150601,Europe,Northern Europe,Finlandia,11,4,3296.05
+131,20150601,Europe,Northern Europe,Irlanda,5,2,2508.68
+132,20150601,Europe,Northern Europe,Noruega,10,6,3216.24
+133,20150601,Europe,Northern Europe,Reino Unido,289,155,63995.17
+134,20150601,Europe,Northern Europe,Suecia,33,20,10482.79
+135,20150601,Europe,Southern Europe,España,130,66,32937.11
+136,20150601,Europe,Southern Europe,Italia,181,87,53128.61
+137,20150601,Europe,Southern Europe,Portugal,9,3,2964.15
+138,20150601,Europe,Western Europe,Alemania,381,218,93320.71
+139,20150601,Europe,Western Europe,Austria,31,18,8675.48
+140,20150601,Europe,Western Europe,Bélgica,20,14,5955.95
+141,20150601,Europe,Western Europe,Francia,526,297,141413.89
+142,20150601,Europe,Western Europe,Países Bajos,69,39,15865.25
+143,20150601,Europe,Western Europe,Suiza,13,7,3545.41
+144,20150701,Europe,Northern Europe,Dinamarca,9,4,3019.86
+145,20150701,Europe,Northern Europe,Finlandia,7,2,1751.16
+146,20150701,Europe,Northern Europe,Irlanda,17,10,4380.72
+147,20150701,Europe,Northern Europe,Noruega,17,10,5170.16
+148,20150701,Europe,Northern Europe,Reino Unido,308,157,80658.53
+149,20150701,Europe,Northern Europe,Suecia,27,17,6796.91
+150,20150701,Europe,Southern Europe,Chipre,2,2,119.39
+151,20150701,Europe,Southern Europe,España,184,119,51228.19
+152,20150701,Europe,Southern Europe,Italia,199,103,45031.7
+153,20150701,Europe,Southern Europe,Portugal,18,7,3962.75
+154,20150701,Europe,Western Europe,Alemania,346,195,99206.86
+155,20150701,Europe,Western Europe,Austria,53,35,14267.23
+156,20150701,Europe,Western Europe,Bélgica,33,19,7821.24
+157,20150701,Europe,Western Europe,Francia,464,248,116340.25
+158,20150701,Europe,Western Europe,Países Bajos,74,31,16891.64
+159,20150701,Europe,Western Europe,Suiza,5,4,1380.75
+160,20150801,Europe,Northern Europe,Dinamarca,14,6,3489.24
+161,20150801,Europe,Northern Europe,Finlandia,16,7,5258.28
+162,20150801,Europe,Northern Europe,Irlanda,25,15,7810.0
+163,20150801,Europe,Northern Europe,Noruega,14,9,2360.16
+164,20150801,Europe,Northern Europe,Reino Unido,287,152,74602.83
+165,20150801,Europe,Northern Europe,Suecia,43,26,13832.64
+166,20150801,Europe,Southern Europe,España,120,59,27895.51
+167,20150801,Europe,Southern Europe,Grecia,2,0,753.06
+168,20150801,Europe,Southern Europe,Italia,207,101,46807.1
+169,20150801,Europe,Southern Europe,Portugal,8,2,1404.73
+170,20150801,Europe,Western Europe,Alemania,379,224,93529.58
+171,20150801,Europe,Western Europe,Austria,50,32,10507.19
+172,20150801,Europe,Western Europe,Bélgica,20,10,4573.59
+173,20150801,Europe,Western Europe,Francia,463,252,118323.52
+174,20150801,Europe,Western Europe,Luxemburgo,2,2,16.6
+175,20150801,Europe,Western Europe,Países Bajos,92,55,26009.79
+176,20150801,Europe,Western Europe,Suiza,20,14,5598.73
+177,20150901,Europe,Northern Europe,Dinamarca,9,4,1101.03
+178,20150901,Europe,Northern Europe,Finlandia,10,5,1842.4
+179,20150901,Europe,Northern Europe,Irlanda,17,9,2614.83
+180,20150901,Europe,Northern Europe,Noruega,13,8,3648.64
+181,20150901,Europe,Northern Europe,Reino Unido,262,143,67183.27
+182,20150901,Europe,Northern Europe,Suecia,33,26,8088.84
+183,20150901,Europe,Southern Europe,España,139,76,37675.43
+184,20150901,Europe,Southern Europe,Grecia,3,1,662.33
+185,20150901,Europe,Southern Europe,Italia,201,101,50671.78
+186,20150901,Europe,Southern Europe,Portugal,12,6,4051.31
+187,20150901,Europe,Western Europe,Alemania,340,185,88729.25
+188,20150901,Europe,Western Europe,Austria,45,20,9772.88
+189,20150901,Europe,Western Europe,Bélgica,18,7,4016.25
+190,20150901,Europe,Western Europe,Francia,521,306,145311.18
+191,20150901,Europe,Western Europe,Países Bajos,61,41,17286.06
+192,20150901,Europe,Western Europe,Suiza,22,13,5123.48
+193,20151001,Europe,Northern Europe,Dinamarca,4,4,1543.83
+194,20151001,Europe,Northern Europe,Finlandia,11,4,2714.87
+195,20151001,Europe,Northern Europe,Irlanda,29,20,9320.41
+196,20151001,Europe,Northern Europe,Noruega,9,7,2107.51
+197,20151001,Europe,Northern Europe,Reino Unido,212,106,51523.93
+198,20151001,Europe,Northern Europe,Suecia,30,17,6349.0
+199,20151001,Europe,Southern Europe,España,125,72,28045.51
+200,20151001,Europe,Southern Europe,Italia,132,75,31008.7
+201,20151001,Europe,Southern Europe,Portugal,10,6,1765.72
+202,20151001,Europe,Western Europe,Alemania,255,145,70724.82
+203,20151001,Europe,Western Europe,Austria,39,21,10790.93
+204,20151001,Europe,Western Europe,Bélgica,27,16,9180.83
+205,20151001,Europe,Western Europe,Francia,373,206,101667.89
+206,20151001,Europe,Western Europe,Países Bajos,57,26,16424.0
+207,20151001,Europe,Western Europe,Suiza,5,3,470.3
+208,20151001,Pacific Asia,Eastern Asia,China,114,66,26258.36
+209,20151001,Pacific Asia,Eastern Asia,Corea del Sur,10,5,2556.1
+210,20151001,Pacific Asia,Eastern Asia,Hong Kong,3,1,720.36
+211,20151001,Pacific Asia,Eastern Asia,Japón,13,7,2960.94
+212,20151001,Pacific Asia,Oceania,Australia,115,57,29565.12
+213,20151001,Pacific Asia,South Asia,Afganistán,2,1,706.28
+214,20151001,Pacific Asia,South Asia,Bangladés,6,3,1654.71
+215,20151001,Pacific Asia,South Asia,India,49,25,12064.89
+216,20151001,Pacific Asia,South Asia,Nepal,3,1,914.08
+217,20151001,Pacific Asia,South Asia,Pakistán,9,6,2398.17
+218,20151001,Pacific Asia,Southeast Asia,Camboya,2,2,755.86
+219,20151001,Pacific Asia,Southeast Asia,Filipinas,39,23,9794.82
+220,20151001,Pacific Asia,Southeast Asia,Indonesia,49,23,14327.98
+221,20151001,Pacific Asia,Southeast Asia,Malasia,13,7,3727.42
+222,20151001,Pacific Asia,Southeast Asia,Myanmar (Birmania),4,3,1571.83
+223,20151001,Pacific Asia,Southeast Asia,Singapur,1,1,707.96
+224,20151001,Pacific Asia,Southeast Asia,Tailandia,14,8,2372.38
+225,20151001,Pacific Asia,Southeast Asia,Vietnam,11,6,1556.02
+226,20151101,Pacific Asia,Eastern Asia,China,320,165,86003.69
+227,20151101,Pacific Asia,Eastern Asia,Corea del Sur,46,27,13489.84
+228,20151101,Pacific Asia,Eastern Asia,Hong Kong,4,1,828.55
+229,20151101,Pacific Asia,Eastern Asia,Japón,52,25,14135.41
+230,20151101,Pacific Asia,Eastern Asia,Mongolia,1,1,2.0
+231,20151101,Pacific Asia,Oceania,Australia,438,233,106096.93
+232,20151101,Pacific Asia,South Asia,Afganistán,3,2,1215.64
+233,20151101,Pacific Asia,South Asia,Bangladés,18,8,3201.02
+234,20151101,Pacific Asia,South Asia,Bután,1,1,313.28
+235,20151101,Pacific Asia,South Asia,India,238,131,63178.43
+236,20151101,Pacific Asia,South Asia,Nepal,8,5,3677.64
+237,20151101,Pacific Asia,South Asia,Pakistán,50,29,12395.22
+238,20151101,Pacific Asia,South Asia,Sri Lanka,3,2,261.0
+239,20151101,Pacific Asia,Southeast Asia,Camboya,3,2,1261.04
+240,20151101,Pacific Asia,Southeast Asia,Filipinas,125,69,32730.59
+241,20151101,Pacific Asia,Southeast Asia,Indonesia,261,149,71700.68
+242,20151101,Pacific Asia,Southeast Asia,Malasia,22,13,5137.31
+243,20151101,Pacific Asia,Southeast Asia,Myanmar (Birmania),33,18,7390.16
+244,20151101,Pacific Asia,Southeast Asia,Singapur,45,27,11216.23
+245,20151101,Pacific Asia,Southeast Asia,Tailandia,41,23,14260.02
+246,20151101,Pacific Asia,Southeast Asia,Vietnam,17,10,4464.28
+247,20151201,Pacific Asia,Eastern Asia,China,325,174,85059.61
+248,20151201,Pacific Asia,Eastern Asia,Corea del Sur,34,26,9494.05
+249,20151201,Pacific Asia,Eastern Asia,Hong Kong,7,2,1394.25
+250,20151201,Pacific Asia,Eastern Asia,Japón,45,22,9998.37
+251,20151201,Pacific Asia,Eastern Asia,Taiwán,2,0,803.16
+252,20151201,Pacific Asia,Oceania,Australia,459,243,108672.68
+253,20151201,Pacific Asia,Oceania,Papúa Nueva Guinea,9,5,2319.6
+254,20151201,Pacific Asia,South Asia,Afganistán,10,5,2779.38
+255,20151201,Pacific Asia,South Asia,Bangladés,22,13,4211.11
+256,20151201,Pacific Asia,South Asia,India,291,164,78627.16
+257,20151201,Pacific Asia,South Asia,Pakistán,47,29,9354.49
+258,20151201,Pacific Asia,South Asia,Sri Lanka,1,1,16.0
+259,20151201,Pacific Asia,Southeast Asia,Camboya,13,8,3557.95
+260,20151201,Pacific Asia,Southeast Asia,Filipinas,110,58,32487.45
+261,20151201,Pacific Asia,Southeast Asia,Indonesia,252,146,66947.61
+262,20151201,Pacific Asia,Southeast Asia,Laos,1,1,105.6
+263,20151201,Pacific Asia,Southeast Asia,Malasia,28,14,9183.04
+264,20151201,Pacific Asia,Southeast Asia,Myanmar (Birmania),25,15,7427.57
+265,20151201,Pacific Asia,Southeast Asia,Singapur,33,17,6926.51
+266,20151201,Pacific Asia,Southeast Asia,Tailandia,53,28,10429.15
+267,20151201,Pacific Asia,Southeast Asia,Vietnam,38,17,7386.68
+268,20160101,Pacific Asia,Eastern Asia,China,312,171,81427.3
+269,20160101,Pacific Asia,Eastern Asia,Corea del Sur,25,19,7652.96
+270,20160101,Pacific Asia,Eastern Asia,Hong Kong,2,1,923.34
+271,20160101,Pacific Asia,Eastern Asia,Japón,35,20,8692.12
+272,20160101,Pacific Asia,Oceania,Australia,434,239,115387.69
+273,20160101,Pacific Asia,South Asia,Afganistán,8,5,2909.47
+274,20160101,Pacific Asia,South Asia,Bangladés,49,30,6852.52
+275,20160101,Pacific Asia,South Asia,India,301,171,79635.12
+276,20160101,Pacific Asia,South Asia,Pakistán,40,19,11151.16
+277,20160101,Pacific Asia,Southeast Asia,Camboya,9,5,3384.52
+278,20160101,Pacific Asia,Southeast Asia,Filipinas,111,67,30615.22
+279,20160101,Pacific Asia,Southeast Asia,Indonesia,240,127,61503.89
+280,20160101,Pacific Asia,Southeast Asia,Malasia,49,32,13371.42
+281,20160101,Pacific Asia,Southeast Asia,Myanmar (Birmania),19,10,5397.25
+282,20160101,Pacific Asia,Southeast Asia,Singapur,19,8,6682.15
+283,20160101,Pacific Asia,Southeast Asia,Tailandia,47,33,12898.04
+284,20160101,Pacific Asia,Southeast Asia,Vietnam,72,41,19304.64
+285,20160201,Pacific Asia,Eastern Asia,China,358,200,81177.06
+286,20160201,Pacific Asia,Eastern Asia,Corea del Sur,16,5,6505.7
+287,20160201,Pacific Asia,Eastern Asia,Japón,53,31,13142.48
+288,20160201,Pacific Asia,Eastern Asia,Taiwán,1,0,252.0
+289,20160201,Pacific Asia,Oceania,Australia,375,203,103743.64
+290,20160201,Pacific Asia,Oceania,Papúa Nueva Guinea,4,1,1173.6
+291,20160201,Pacific Asia,South Asia,Afganistán,15,9,2911.26
+292,20160201,Pacific Asia,South Asia,Bangladés,32,17,7026.96
+293,20160201,Pacific Asia,South Asia,India,284,146,78992.96
+294,20160201,Pacific Asia,South Asia,Nepal,4,3,1847.52
+295,20160201,Pacific Asia,South Asia,Pakistán,35,24,8976.76
+296,20160201,Pacific Asia,South Asia,Sri Lanka,2,1,253.8
+297,20160201,Pacific Asia,Southeast Asia,Camboya,12,7,2490.61
+298,20160201,Pacific Asia,Southeast Asia,Filipinas,109,54,28534.07
+299,20160201,Pacific Asia,Southeast Asia,Indonesia,184,101,49235.09
+300,20160201,Pacific Asia,Southeast Asia,Malasia,35,19,8350.15
+301,20160201,Pacific Asia,Southeast Asia,Myanmar (Birmania),24,15,6987.25
+302,20160201,Pacific Asia,Southeast Asia,Singapur,7,5,1043.65
+303,20160201,Pacific Asia,Southeast Asia,Tailandia,53,27,15298.87
+304,20160201,Pacific Asia,Southeast Asia,Vietnam,47,25,11198.07
+305,20160301,Pacific Asia,Eastern Asia,China,158,84,41012.08
+306,20160301,Pacific Asia,Eastern Asia,Corea del Sur,15,11,2241.48
+307,20160301,Pacific Asia,Eastern Asia,Hong Kong,3,2,264.9
+308,20160301,Pacific Asia,Eastern Asia,Japón,14,7,3428.03
+309,20160301,Pacific Asia,Eastern Asia,Taiwán,8,3,1839.29
+310,20160301,Pacific Asia,Oceania,Australia,531,307,141691.55
+311,20160301,Pacific Asia,Oceania,Nueva Zelanda,510,273,130872.2
+312,20160301,Pacific Asia,Oceania,Papúa Nueva Guinea,3,1,719.45
+313,20160301,Pacific Asia,South Asia,Afganistán,8,4,2256.94
+314,20160301,Pacific Asia,South Asia,Bangladés,14,10,2752.25
+315,20160301,Pacific Asia,South Asia,India,130,81,35000.52
+316,20160301,Pacific Asia,South Asia,Nepal,3,3,1563.24
+317,20160301,Pacific Asia,South Asia,Pakistán,32,18,7765.6
+318,20160301,Pacific Asia,Southeast Asia,Camboya,1,1,7.7
+319,20160301,Pacific Asia,Southeast Asia,Filipinas,70,39,16302.1
+320,20160301,Pacific Asia,Southeast Asia,Indonesia,167,92,40024.4
+321,20160301,Pacific Asia,Southeast Asia,Malasia,6,4,1533.73
+322,20160301,Pacific Asia,Southeast Asia,Myanmar (Birmania),6,0,1584.42
+323,20160301,Pacific Asia,Southeast Asia,Singapur,13,5,3628.04
+324,20160301,Pacific Asia,Southeast Asia,Tailandia,42,26,11630.17
+325,20160301,Pacific Asia,Southeast Asia,Vietnam,30,16,8759.71
+326,20160401,Pacific Asia,Oceania,Australia,22,13,7347.66
+327,20160401,Pacific Asia,Oceania,Nueva Zelanda,26,15,5834.76
+328,20160401,Pacific Asia,Southeast Asia,Indonesia,2,1,1067.75
+329,20160401,USCA,East of USA,Estados Unidos,506,284,135250.25
+330,20160401,USCA,South of  USA ,Estados Unidos,234,118,61393.03
+331,20160401,USCA,US Center ,Estados Unidos,400,216,100753.18
+332,20160401,USCA,West of USA ,Estados Unidos,516,278,125206.56
+333,20160501,USCA,East of USA,Estados Unidos,476,272,108845.71
+334,20160501,USCA,South of  USA ,Estados Unidos,309,166,80479.0
+335,20160501,USCA,US Center ,Estados Unidos,407,226,105057.87
+336,20160501,USCA,West of USA ,Estados Unidos,571,307,151150.84
+337,20160601,USCA,East of USA,Estados Unidos,457,258,125899.64
+338,20160601,USCA,South of  USA ,Estados Unidos,258,159,61236.53
+339,20160601,USCA,US Center ,Estados Unidos,389,219,113050.21
+340,20160601,USCA,West of USA ,Estados Unidos,586,332,159130.25
+341,20160701,USCA,East of USA,Estados Unidos,483,234,124803.79
+342,20160701,USCA,South of  USA ,Estados Unidos,325,193,85929.39
+343,20160701,USCA,US Center ,Estados Unidos,383,192,104223.51
+344,20160701,USCA,West of USA ,Estados Unidos,567,303,139400.63
+345,20160801,Africa,Central Africa,Angola,2,2,10.3
+346,20160801,Africa,Central Africa,Camerún,6,3,409.97
+347,20160801,Africa,Central Africa,República Democrática del Congo,6,3,736.77
+348,20160801,Africa,East Africa,Kenia,4,3,913.76
+349,20160801,Africa,East Africa,Madagascar,1,0,401.98
+350,20160801,Africa,East Africa,Mozambique,4,3,718.46
+351,20160801,Africa,East Africa,Somalia,1,1,13.0
+352,20160801,Africa,East Africa,Tanzania,7,2,1638.09
+353,20160801,Africa,East Africa,Zambia,6,2,730.18
+354,20160801,Africa,East Africa,Zimbabue,1,1,4.0
+355,20160801,Africa,North Africa,Argelia,7,2,1692.06
+356,20160801,Africa,North Africa,Egipto,18,10,4728.19
+357,20160801,Africa,North Africa,Libia,3,1,716.98
+358,20160801,Africa,North Africa,Marruecos,20,12,6583.62
+359,20160801,Africa,North Africa,Sudán,4,1,1259.26
+360,20160801,Africa,North Africa,Túnez,3,3,460.39
+361,20160801,Africa,Southern Africa,SudAfrica,31,14,8923.77
+362,20160801,Africa,West Africa,Costa de Marfil,2,0,964.75
+363,20160801,Africa,West Africa,Ghana,2,2,911.36
+364,20160801,Africa,West Africa,Liberia,2,1,321.37
+365,20160801,Africa,West Africa,Mauritania,1,0,919.96
+366,20160801,Africa,West Africa,Nigeria,30,20,6474.58
+367,20160801,Africa,West Africa,Níger,2,1,1021.65
+368,20160801,Africa,West Africa,República de Gambia,1,1,905.46
+369,20160801,Africa,West Africa,Togo,1,0,250.0
+370,20160801,Europe,Eastern Europe,Moldavia,4,3,1330.55
+371,20160801,Europe,Eastern Europe,Polonia,8,2,2695.44
+372,20160801,Europe,Eastern Europe,República Checa,1,0,208.59
+373,20160801,Europe,Eastern Europe,Rumania,4,2,88.69
+374,20160801,Europe,Eastern Europe,Rusia,8,5,3368.91
+375,20160801,Europe,Eastern Europe,Ucrania,9,4,2199.92
+376,20160801,Europe,Northern Europe,Lituania,3,1,513.98
+377,20160801,Europe,Southern Europe,Croacia,1,1,12.3
+378,20160801,Europe,Western Europe,Austria,2,0,213.5
+379,20160801,Pacific Asia,Central Asia,Kazajistán,2,2,7.0
+380,20160801,Pacific Asia,South Asia,Irán,29,14,6579.17
+381,20160801,Pacific Asia,West Asia,Arabia Saudí,20,13,4400.66
+382,20160801,Pacific Asia,West Asia,Azerbaiyán,4,4,1310.92
+383,20160801,Pacific Asia,West Asia,Georgia,1,0,2.6
+384,20160801,Pacific Asia,West Asia,Irak,19,9,3699.81
+385,20160801,Pacific Asia,West Asia,Israel,7,5,2362.97
+386,20160801,Pacific Asia,West Asia,Jordania,2,1,310.68
+387,20160801,Pacific Asia,West Asia,Qatar,1,1,417.23
+388,20160801,Pacific Asia,West Asia,Turquía,55,29,17013.28
+389,20160801,Pacific Asia,West Asia,Yemen,4,2,1383.53
+390,20160801,USCA,Canada,Canada,14,3,4375.07
+391,20160801,USCA,East of USA,Estados Unidos,401,228,114194.04
+392,20160801,USCA,South of  USA ,Estados Unidos,219,117,55871.84
+393,20160801,USCA,US Center ,Estados Unidos,356,218,89963.88
+394,20160801,USCA,West of USA ,Estados Unidos,427,231,109762.02
+395,20160901,Africa,Central Africa,Angola,13,10,3719.85
+396,20160901,Africa,Central Africa,Camerún,20,6,4107.21
+397,20160901,Africa,Central Africa,República Centroafricana,5,4,1628.99
+398,20160901,Africa,Central Africa,República Democrática del Congo,78,52,19878.63
+399,20160901,Africa,Central Africa,República del Congo,3,2,323.27
+400,20160901,Africa,East Africa,Kenia,25,10,5886.73
+401,20160901,Africa,East Africa,Madagascar,15,8,2718.68
+402,20160901,Africa,East Africa,Mozambique,17,11,4914.28
+403,20160901,Africa,East Africa,Ruanda,1,1,2.0
+404,20160901,Africa,East Africa,Somalia,8,5,2591.77
+405,20160901,Africa,East Africa,Sudán del Sur,1,1,501.28
+406,20160901,Africa,East Africa,Tanzania,26,9,6324.78
+407,20160901,Africa,East Africa,Uganda,10,7,3447.13
+408,20160901,Africa,East Africa,Zambia,21,10,6260.62
+409,20160901,Africa,East Africa,Zimbabue,20,10,3255.21
+410,20160901,Africa,North Africa,Argelia,31,16,9249.57
+411,20160901,Africa,North Africa,Egipto,101,59,26405.83
+412,20160901,Africa,North Africa,Libia,8,4,1589.43
+413,20160901,Africa,North Africa,Marruecos,68,32,18218.83
+414,20160901,Africa,North Africa,Sudán,33,14,7617.85
+415,20160901,Africa,North Africa,Túnez,3,3,269.0
+416,20160901,Africa,Southern Africa,Lesoto,1,0,1.3
+417,20160901,Africa,Southern Africa,Namibia,1,0,252.8
+418,20160901,Africa,Southern Africa,Suazilandia,1,1,399.98
+419,20160901,Africa,Southern Africa,SudAfrica,91,45,22354.89
+420,20160901,Africa,West Africa,Benín,6,5,3267.24
+421,20160901,Africa,West Africa,Burkina Faso,3,1,374.93
+422,20160901,Africa,West Africa,Costa de Marfil,14,8,2714.17
+423,20160901,Africa,West Africa,Ghana,23,10,4617.02
+424,20160901,Africa,West Africa,Guinea,1,0,480.98
+425,20160901,Africa,West Africa,Guinea-Bissau,3,1,378.87
+426,20160901,Africa,West Africa,Liberia,3,2,331.17
+427,20160901,Africa,West Africa,Mali,11,8,2661.97
+428,20160901,Africa,West Africa,Mauritania,1,1,7.6
+429,20160901,Africa,West Africa,Nigeria,163,89,43476.09
+430,20160901,Africa,West Africa,Níger,8,3,2223.38
+431,20160901,Africa,West Africa,Senegal,26,9,5335.71
+432,20160901,Africa,West Africa,Togo,6,3,1881.61
+433,20160901,Europe,Eastern Europe,Bielorrusia,5,3,1731.99
+434,20160901,Europe,Eastern Europe,Bulgaria,15,9,4498.43
+435,20160901,Europe,Eastern Europe,Eslovaquia,2,2,1053.96
+436,20160901,Europe,Eastern Europe,Hungría,8,5,1915.39
+437,20160901,Europe,Eastern Europe,Moldavia,9,7,1610.28
+438,20160901,Europe,Eastern Europe,Polonia,41,23,8590.74
+439,20160901,Europe,Eastern Europe,República Checa,15,9,4975.85
+440,20160901,Europe,Eastern Europe,Rumania,29,13,8161.92
+441,20160901,Europe,Eastern Europe,Rusia,59,33,13951.47
+442,20160901,Europe,Eastern Europe,Ucrania,73,46,16744.46
+443,20160901,Europe,Northern Europe,Lituania,5,2,1831.11
+444,20160901,Europe,Southern Europe,Albania,2,2,1461.94
+445,20160901,Europe,Southern Europe,Bosnia y Herzegovina,5,5,2423.97
+446,20160901,Europe,Southern Europe,Croacia,2,2,316.8
+447,20160901,Europe,Southern Europe,Eslovenia,2,2,107.9
+448,20160901,Europe,Southern Europe,Macedonia,1,0,901.98
+449,20160901,Europe,Southern Europe,Montenegro,3,2,825.75
+450,20160901,Europe,Western Europe,Austria,10,8,2442.54
+451,20160901,Pacific Asia,Central Asia,Kazajistán,26,9,6796.59
+452,20160901,Pacific Asia,Central Asia,Kirguistán,2,0,705.06
+453,20160901,Pacific Asia,Central Asia,Tayikistán,1,0,9.6
+454,20160901,Pacific Asia,Central Asia,Turkmenistán,5,2,1272.09
+455,20160901,Pacific Asia,Central Asia,Uzbekistán,10,4,3688.43
+456,20160901,Pacific Asia,Eastern Asia,Mongolia,6,3,994.35
+457,20160901,Pacific Asia,South Asia,Irán,96,54,21999.62
+458,20160901,Pacific Asia,West Asia,Arabia Saudí,53,26,14261.98
+459,20160901,Pacific Asia,West Asia,Armenia,1,1,27.59
+460,20160901,Pacific Asia,West Asia,Azerbaiyán,2,1,1458.02
+461,20160901,Pacific Asia,West Asia,Georgia,8,7,1761.31
+462,20160901,Pacific Asia,West Asia,Irak,51,26,15097.26
+463,20160901,Pacific Asia,West Asia,Israel,14,10,4186.3
+464,20160901,Pacific Asia,West Asia,Jordania,4,2,226.69
+465,20160901,Pacific Asia,West Asia,Kuwait,1,0,3.35
+466,20160901,Pacific Asia,West Asia,Qatar,1,0,104.3
+467,20160901,Pacific Asia,West Asia,Siria,1,1,14.0
+468,20160901,Pacific Asia,West Asia,Turquía,234,134,54250.77
+469,20160901,Pacific Asia,West Asia,Yemen,1,1,2.5
+470,20160901,USCA,Canada,Canada,58,35,11694.83
+471,20161001,Africa,Central Africa,Angola,35,13,8036.08
+472,20161001,Africa,Central Africa,Camerún,24,14,5102.55
+473,20161001,Africa,Central Africa,Gabón,2,0,816.35
+474,20161001,Africa,Central Africa,República Centroafricana,1,1,405.98
+475,20161001,Africa,Central Africa,República Democrática del Congo,58,36,15722.68
+476,20161001,Africa,East Africa,Kenia,13,6,3640.42
+477,20161001,Africa,East Africa,Madagascar,14,7,4177.27
+478,20161001,Africa,East Africa,Mozambique,5,4,928.0
+479,20161001,Africa,East Africa,Ruanda,3,1,1142.03
+480,20161001,Africa,East Africa,Somalia,12,7,2820.66
+481,20161001,Africa,East Africa,Tanzania,24,17,5640.3
+482,20161001,Africa,East Africa,Uganda,4,3,1320.02
+483,20161001,Africa,East Africa,Yibuti,4,2,969.06
+484,20161001,Africa,East Africa,Zambia,15,9,4098.11
+485,20161001,Africa,East Africa,Zimbabue,15,11,4122.69
+486,20161001,Africa,North Africa,Argelia,27,15,6265.51
+487,20161001,Africa,North Africa,Egipto,80,39,20162.72
+488,20161001,Africa,North Africa,Libia,7,5,1938.57
+489,20161001,Africa,North Africa,Marruecos,78,34,16395.77
+490,20161001,Africa,North Africa,Sudán,17,8,5812.52
+491,20161001,Africa,North Africa,Túnez,4,2,1424.25
+492,20161001,Africa,Southern Africa,Botsuana,4,2,1365.04
+493,20161001,Africa,Southern Africa,Suazilandia,1,1,503.58
+494,20161001,Africa,Southern Africa,SudAfrica,66,34,18366.33
+495,20161001,Africa,West Africa,Benín,8,3,1356.65
+496,20161001,Africa,West Africa,Costa de Marfil,22,15,4683.35
+497,20161001,Africa,West Africa,Ghana,19,12,5601.54
+498,20161001,Africa,West Africa,Guinea,6,2,2146.89
+499,20161001,Africa,West Africa,Guinea-Bissau,3,2,225.09
+500,20161001,Africa,West Africa,Liberia,1,0,549.98
+501,20161001,Africa,West Africa,Mali,8,5,1663.53
+502,20161001,Africa,West Africa,Mauritania,1,0,301.98
+503,20161001,Africa,West Africa,Nigeria,160,77,39482.04
+504,20161001,Africa,West Africa,Níger,11,9,4007.62
+505,20161001,Africa,West Africa,Senegal,16,9,5220.64
+506,20161001,Africa,West Africa,Sierra Leona,1,1,57.3
+507,20161001,Africa,West Africa,Sáhara Occidental,1,1,401.98
+508,20161001,Africa,West Africa,Togo,14,6,3132.37
+509,20161001,Europe,Eastern Europe,Bielorrusia,23,11,5547.45
+510,20161001,Europe,Eastern Europe,Bulgaria,9,5,1604.81
+511,20161001,Europe,Eastern Europe,Hungría,10,8,2948.67
+512,20161001,Europe,Eastern Europe,Moldavia,3,2,1012.54
+513,20161001,Europe,Eastern Europe,Polonia,40,25,10610.14
+514,20161001,Europe,Eastern Europe,República Checa,25,11,5197.81
+515,20161001,Europe,Eastern Europe,Rumania,33,20,8774.74
+516,20161001,Europe,Eastern Europe,Rusia,67,35,21182.39
+517,20161001,Europe,Eastern Europe,Ucrania,74,43,19224.64
+518,20161001,Europe,Northern Europe,Estonia,1,1,422.07
+519,20161001,Europe,Northern Europe,Lituania,8,7,1931.52
+520,20161001,Europe,Southern Europe,Albania,3,2,1413.74
+521,20161001,Europe,Southern Europe,Bosnia y Herzegovina,3,2,973.25
+522,20161001,Europe,Southern Europe,Croacia,3,2,1431.84
+523,20161001,Europe,Western Europe,Austria,10,4,4013.11
+524,20161001,Pacific Asia,Central Asia,Kazajistán,20,10,5361.6
+525,20161001,Pacific Asia,Central Asia,Kirguistán,11,4,3655.11
+526,20161001,Pacific Asia,Central Asia,Turkmenistán,5,4,1934.59
+527,20161001,Pacific Asia,Central Asia,Uzbekistán,7,4,1666.36
+528,20161001,Pacific Asia,Eastern Asia,Mongolia,6,5,2087.29
+529,20161001,Pacific Asia,South Asia,Irán,130,72,29684.63
+530,20161001,Pacific Asia,West Asia,Arabia Saudí,69,46,16135.94
+531,20161001,Pacific Asia,West Asia,Azerbaiyán,2,1,615.98
+532,20161001,Pacific Asia,West Asia,Emiratos Árabes Unidos,6,3,1829.02
+533,20161001,Pacific Asia,West Asia,Georgia,7,4,2417.57
+534,20161001,Pacific Asia,West Asia,Irak,65,38,15914.63
+535,20161001,Pacific Asia,West Asia,Israel,25,15,7128.69
+536,20161001,Pacific Asia,West Asia,Jordania,5,3,1180.48
+537,20161001,Pacific Asia,West Asia,Líbano,2,1,4.2
+538,20161001,Pacific Asia,West Asia,Omán,2,0,13.75
+539,20161001,Pacific Asia,West Asia,Qatar,4,2,773.06
+540,20161001,Pacific Asia,West Asia,Siria,5,3,1374.04
+541,20161001,Pacific Asia,West Asia,Turquía,246,142,61421.24
+542,20161001,Pacific Asia,West Asia,Yemen,5,5,1120.83
+543,20161001,USCA,Canada,Canada,58,23,11925.09
+544,20161101,Africa,Central Africa,Angola,23,16,6708.62
+545,20161101,Africa,Central Africa,Camerún,24,10,5631.15
+546,20161101,Africa,Central Africa,Gabón,8,8,2702.49
+547,20161101,Africa,Central Africa,Guinea Ecuatorial,2,2,3.2
+548,20161101,Africa,Central Africa,República Centroafricana,1,0,157.9
+549,20161101,Africa,Central Africa,República Democrática del Congo,86,48,22942.55
+550,20161101,Africa,East Africa,Etiopía,4,1,894.35
+551,20161101,Africa,East Africa,Kenia,16,6,4742.56
+552,20161101,Africa,East Africa,Madagascar,11,7,1869.62
+553,20161101,Africa,East Africa,Mozambique,19,11,6831.35
+554,20161101,Africa,East Africa,Ruanda,7,3,2939.8
+555,20161101,Africa,East Africa,Somalia,14,10,3397.14
+556,20161101,Africa,East Africa,Tanzania,14,7,3297.75
+557,20161101,Africa,East Africa,Uganda,12,6,3368.28
+558,20161101,Africa,East Africa,Yibuti,4,3,1475.32
+559,20161101,Africa,East Africa,Zambia,14,10,4138.52
+560,20161101,Africa,East Africa,Zimbabue,7,3,1645.61
+561,20161101,Africa,North Africa,Argelia,42,24,11765.49
+562,20161101,Africa,North Africa,Egipto,80,45,14376.31
+563,20161101,Africa,North Africa,Libia,10,4,4069.03
+564,20161101,Africa,North Africa,Marruecos,86,51,21407.6
+565,20161101,Africa,North Africa,Sudán,19,13,5985.58
+566,20161101,Africa,North Africa,Túnez,1,1,1101.24
+567,20161101,Africa,Southern Africa,Lesoto,2,1,40.4
+568,20161101,Africa,Southern Africa,SudAfrica,76,41,22253.94
+569,20161101,Africa,West Africa,Benín,5,1,1923.11
+570,20161101,Africa,West Africa,Costa de Marfil,1,1,14.8
+571,20161101,Africa,West Africa,Ghana,16,8,3942.79
+572,20161101,Africa,West Africa,Liberia,2,0,329.87
+573,20161101,Africa,West Africa,Mali,5,3,423.38
+574,20161101,Africa,West Africa,Mauritania,2,1,766.48
+575,20161101,Africa,West Africa,Nigeria,159,82,48496.23
+576,20161101,Africa,West Africa,Níger,7,3,3319.72
+577,20161101,Africa,West Africa,Senegal,18,6,3624.88
+578,20161101,Africa,West Africa,Sierra Leona,4,1,1221.94
+579,20161101,Africa,West Africa,Togo,6,0,2118.77
+580,20161101,Europe,Eastern Europe,Bielorrusia,18,9,5822.18
+581,20161101,Europe,Eastern Europe,Bulgaria,10,3,3014.35
+582,20161101,Europe,Eastern Europe,Eslovaquia,1,1,307.78
+583,20161101,Europe,Eastern Europe,Hungría,6,3,2527.33
+584,20161101,Europe,Eastern Europe,Moldavia,6,2,983.57
+585,20161101,Europe,Eastern Europe,Polonia,63,36,15396.97
+586,20161101,Europe,Eastern Europe,República Checa,11,7,4002.55
+587,20161101,Europe,Eastern Europe,Rumania,46,21,9927.55
+588,20161101,Europe,Eastern Europe,Rusia,58,34,14689.61
+589,20161101,Europe,Eastern Europe,Ucrania,71,43,21862.7
+590,20161101,Europe,Northern Europe,Estonia,1,1,1.3
+591,20161101,Europe,Northern Europe,Lituania,4,3,875.56
+592,20161101,Europe,Southern Europe,Albania,2,0,13.1
+593,20161101,Europe,Southern Europe,Bosnia y Herzegovina,3,1,125.24
+594,20161101,Europe,Southern Europe,Croacia,8,4,2910.14
+595,20161101,Europe,Southern Europe,Macedonia,1,0,50.0
+596,20161101,Europe,Southern Europe,Montenegro,1,0,304.18
+597,20161101,Europe,Western Europe,Austria,13,5,3789.16
+598,20161101,Pacific Asia,Central Asia,Kazajistán,20,11,5226.21
+599,20161101,Pacific Asia,Central Asia,Kirguistán,12,8,3072.73
+600,20161101,Pacific Asia,Central Asia,Turkmenistán,1,0,411.48
+601,20161101,Pacific Asia,Central Asia,Uzbekistán,7,5,2052.49
+602,20161101,Pacific Asia,Eastern Asia,Mongolia,7,5,1701.03
+603,20161101,Pacific Asia,South Asia,Irán,103,61,27778.73
+604,20161101,Pacific Asia,West Asia,Arabia Saudí,64,28,14744.46
+605,20161101,Pacific Asia,West Asia,Azerbaiyán,1,0,306.78
+606,20161101,Pacific Asia,West Asia,Baréin,1,0,5.3
+607,20161101,Pacific Asia,West Asia,Emiratos Árabes Unidos,1,1,401.98
+608,20161101,Pacific Asia,West Asia,Georgia,2,1,415.18
+609,20161101,Pacific Asia,West Asia,Irak,67,27,15270.75
+610,20161101,Pacific Asia,West Asia,Israel,17,10,4036.63
+611,20161101,Pacific Asia,West Asia,Jordania,7,3,2826.77
+612,20161101,Pacific Asia,West Asia,Líbano,3,2,715.08
+613,20161101,Pacific Asia,West Asia,Siria,8,4,2456.79
+614,20161101,Pacific Asia,West Asia,Turquía,190,111,50739.82
+615,20161101,Pacific Asia,West Asia,Yemen,12,8,2395.08
+616,20161101,USCA,Canada,Canada,68,40,21620.45
+617,20161201,Africa,Central Africa,Angola,23,17,6076.03
+618,20161201,Africa,Central Africa,Camerún,21,11,6095.95
+619,20161201,Africa,Central Africa,Chad,1,0,554.98
+620,20161201,Africa,Central Africa,Gabón,1,0,701.78
+621,20161201,Africa,Central Africa,República Democrática del Congo,62,33,18710.28
+622,20161201,Africa,Central Africa,República del Congo,2,2,10.1
+623,20161201,Africa,East Africa,Burundi,1,0,3.0
+624,20161201,Africa,East Africa,Eritrea,1,1,3.1
+625,20161201,Africa,East Africa,Etiopía,3,2,1087.24
+626,20161201,Africa,East Africa,Kenia,17,11,5927.6
+627,20161201,Africa,East Africa,Madagascar,4,2,553.09
+628,20161201,Africa,East Africa,Mozambique,18,13,4126.23
+629,20161201,Africa,East Africa,Ruanda,15,10,4813.29
+630,20161201,Africa,East Africa,Somalia,8,4,1756.78
+631,20161201,Africa,East Africa,Sudán del Sur,1,1,7.0
+632,20161201,Africa,East Africa,Tanzania,38,25,6276.57
+633,20161201,Africa,East Africa,Uganda,3,2,402.4
+634,20161201,Africa,East Africa,Yibuti,1,1,399.98
+635,20161201,Africa,East Africa,Zambia,19,12,6297.75
+636,20161201,Africa,East Africa,Zimbabue,18,11,5148.36
+637,20161201,Africa,North Africa,Argelia,31,17,6491.98
+638,20161201,Africa,North Africa,Egipto,80,45,17334.55
+639,20161201,Africa,North Africa,Libia,5,3,2746.79
+640,20161201,Africa,North Africa,Marruecos,75,51,15885.54
+641,20161201,Africa,North Africa,Sudán,11,5,1107.65
+642,20161201,Africa,North Africa,Túnez,1,1,5.3
+643,20161201,Africa,Southern Africa,Lesoto,3,2,474.88
+644,20161201,Africa,Southern Africa,Namibia,5,4,1192.63
+645,20161201,Africa,Southern Africa,SudAfrica,80,52,19612.21
+646,20161201,Africa,West Africa,Benín,9,2,1606.87
+647,20161201,Africa,West Africa,Costa de Marfil,32,21,8977.36
+648,20161201,Africa,West Africa,Ghana,12,9,4465.51
+649,20161201,Africa,West Africa,Guinea,6,3,938.47
+650,20161201,Africa,West Africa,Guinea-Bissau,3,2,1262.94
+651,20161201,Africa,West Africa,Mali,9,6,2883.74
+652,20161201,Africa,West Africa,Mauritania,1,0,1.3
+653,20161201,Africa,West Africa,Nigeria,162,84,41420.99
+654,20161201,Africa,West Africa,Senegal,26,12,7255.75
+655,20161201,Africa,West Africa,Sierra Leona,6,3,1332.93
+656,20161201,Africa,West Africa,Togo,6,2,1883.71
+657,20161201,Europe,Eastern Europe,Bielorrusia,11,6,3872.25
+658,20161201,Europe,Eastern Europe,Bulgaria,17,9,2735.0
+659,20161201,Europe,Eastern Europe,Eslovaquia,4,2,1263.74
+660,20161201,Europe,Eastern Europe,Hungría,22,14,5170.17
+661,20161201,Europe,Eastern Europe,Moldavia,2,2,7.65
+662,20161201,Europe,Eastern Europe,Polonia,55,31,16249.56
+663,20161201,Europe,Eastern Europe,República Checa,9,5,539.79
+664,20161201,Europe,Eastern Europe,Rumania,17,11,6158.34
+665,20161201,Europe,Eastern Europe,Rusia,63,34,15142.37
+666,20161201,Europe,Eastern Europe,Serbia,1,0,120.0
+667,20161201,Europe,Eastern Europe,Ucrania,72,34,16624.76
+668,20161201,Europe,Northern Europe,Estonia,5,5,3027.81
+669,20161201,Europe,Northern Europe,Lituania,6,1,450.47
+670,20161201,Europe,Southern Europe,Albania,3,0,408.48
+671,20161201,Europe,Southern Europe,Bosnia y Herzegovina,4,2,1030.18
+672,20161201,Europe,Southern Europe,Croacia,5,2,2478.41
+673,20161201,Europe,Southern Europe,Eslovenia,1,0,299.98
+674,20161201,Europe,Western Europe,Austria,16,7,3056.77
+675,20161201,Pacific Asia,Central Asia,Kazajistán,16,13,4283.05
+676,20161201,Pacific Asia,Central Asia,Tayikistán,2,1,408.9
+677,20161201,Pacific Asia,Central Asia,Turkmenistán,5,5,1092.23
+678,20161201,Pacific Asia,Central Asia,Uzbekistán,8,3,1727.34
+679,20161201,Pacific Asia,Eastern Asia,Mongolia,4,1,1231.03
+680,20161201,Pacific Asia,South Asia,Irán,88,46,22485.78
+681,20161201,Pacific Asia,West Asia,Arabia Saudí,60,34,14805.53
+682,20161201,Pacific Asia,West Asia,Azerbaiyán,5,1,1395.05
+683,20161201,Pacific Asia,West Asia,Emiratos Árabes Unidos,4,4,906.46
+684,20161201,Pacific Asia,West Asia,Georgia,6,4,2383.81
+685,20161201,Pacific Asia,West Asia,Irak,71,39,15876.07
+686,20161201,Pacific Asia,West Asia,Israel,14,8,2852.63
+687,20161201,Pacific Asia,West Asia,Jordania,9,4,2369.78
+688,20161201,Pacific Asia,West Asia,Líbano,2,1,271.39
+689,20161201,Pacific Asia,West Asia,Qatar,2,2,174.89
+690,20161201,Pacific Asia,West Asia,Siria,9,6,1486.43
+691,20161201,Pacific Asia,West Asia,Turquía,254,136,70032.56
+692,20161201,Pacific Asia,West Asia,Yemen,1,1,10.99
+693,20161201,USCA,Canada,Canada,70,34,14867.45
+694,20170101,Africa,Central Africa,Angola,7,4,2454.57
+695,20170101,Africa,Central Africa,Camerún,2,1,78.8
+696,20170101,Africa,Central Africa,Gabón,1,1,651.18
+697,20170101,Africa,Central Africa,República Democrática del Congo,39,21,11805.03
+698,20170101,Africa,East Africa,Kenia,7,3,1841.91
+699,20170101,Africa,East Africa,Madagascar,5,3,731.47
+700,20170101,Africa,East Africa,Mozambique,12,7,2113.43
+701,20170101,Africa,East Africa,Ruanda,4,0,924.25
+702,20170101,Africa,East Africa,Somalia,4,4,1605.12
+703,20170101,Africa,East Africa,Tanzania,18,9,6122.92
+704,20170101,Africa,East Africa,Uganda,2,2,410.68
+705,20170101,Africa,East Africa,Yibuti,1,0,309.98
+706,20170101,Africa,East Africa,Zambia,11,6,2456.79
+707,20170101,Africa,East Africa,Zimbabue,3,1,236.39
+708,20170101,Africa,North Africa,Argelia,27,14,8197.75
+709,20170101,Africa,North Africa,Egipto,37,22,10097.25
+710,20170101,Africa,North Africa,Marruecos,47,22,12981.25
+711,20170101,Africa,Southern Africa,SudAfrica,36,17,7536.67
+712,20170101,Africa,West Africa,Benín,3,1,141.29
+713,20170101,Africa,West Africa,Costa de Marfil,16,7,2724.15
+714,20170101,Africa,West Africa,Ghana,15,10,4095.44
+715,20170101,Africa,West Africa,Liberia,4,2,1355.56
+716,20170101,Africa,West Africa,Mali,3,0,224.5
+717,20170101,Africa,West Africa,Nigeria,91,41,24056.81
+718,20170101,Africa,West Africa,Níger,5,3,1037.15
+719,20170101,Africa,West Africa,Senegal,2,2,411.58
+720,20170101,Africa,West Africa,Togo,7,3,1977.07
+721,20170101,Europe,Eastern Europe,Bielorrusia,11,8,2719.32
+722,20170101,Europe,Eastern Europe,Bulgaria,8,3,1568.87
+723,20170101,Europe,Eastern Europe,Eslovaquia,1,1,9.3
+724,20170101,Europe,Eastern Europe,Hungría,8,3,3261.1
+725,20170101,Europe,Eastern Europe,Moldavia,4,2,529.77
+726,20170101,Europe,Eastern Europe,Polonia,8,3,2360.96
+727,20170101,Europe,Eastern Europe,República Checa,5,4,2134.27
+728,20170101,Europe,Eastern Europe,Rumania,19,13,5571.23
+729,20170101,Europe,Eastern Europe,Rusia,67,44,16040.67
+730,20170101,Europe,Eastern Europe,Ucrania,24,9,3966.23
+731,20170101,Europe,Northern Europe,Estonia,3,2,146.0
+732,20170101,Europe,Northern Europe,Lituania,15,8,4151.25
+733,20170101,Europe,Southern Europe,Albania,3,3,1509.64
+734,20170101,Europe,Southern Europe,Bosnia y Herzegovina,1,0,401.18
+735,20170101,Europe,Southern Europe,Croacia,8,5,1627.96
+736,20170101,Europe,Southern Europe,Macedonia,1,1,399.98
+737,20170101,Europe,Western Europe,Austria,2,1,469.07
+738,20170101,LATAM,Caribbean,Cuba,54,26,16743.54
+739,20170101,LATAM,Caribbean,Haití,10,3,2445.01
+740,20170101,LATAM,Caribbean,Martinica,3,1,863.66
+741,20170101,LATAM,Caribbean,República Dominicana,54,27,14428.69
+742,20170101,LATAM,Central America,El Salvador,60,34,15689.97
+743,20170101,LATAM,Central America,Guatemala,34,22,6471.86
+744,20170101,LATAM,Central America,Honduras,52,29,13675.02
+745,20170101,LATAM,Central America,México,196,103,51824.21
+746,20170101,LATAM,Central America,Nicaragua,42,24,10893.57
+747,20170101,LATAM,Central America,Panamá,28,16,5190.84
+748,20170101,LATAM,South America,Argentina,29,12,7968.5
+749,20170101,LATAM,South America,Bolivia,3,1,560.18
+750,20170101,LATAM,South America,Brasil,81,46,21552.96
+751,20170101,LATAM,South America,Chile,17,9,4080.33
+752,20170101,LATAM,South America,Colombia,39,26,7194.47
+753,20170101,LATAM,South America,Perú,21,11,4886.35
+754,20170101,LATAM,South America,Uruguay,4,2,914.56
+755,20170101,LATAM,South America,Venezuela,16,11,3793.62
+756,20170101,Pacific Asia,Central Asia,Kazajistán,7,7,2024.8
+757,20170101,Pacific Asia,Central Asia,Kirguistán,9,4,2648.05
+758,20170101,Pacific Asia,Central Asia,Turkmenistán,2,1,410.13
+759,20170101,Pacific Asia,Central Asia,Uzbekistán,6,5,756.75
+760,20170101,Pacific Asia,Eastern Asia,Mongolia,3,1,176.44
+761,20170101,Pacific Asia,South Asia,Irán,52,24,15573.1
+762,20170101,Pacific Asia,West Asia,Arabia Saudí,35,24,8452.9
+763,20170101,Pacific Asia,West Asia,Azerbaiyán,6,5,1880.29
+764,20170101,Pacific Asia,West Asia,Georgia,6,2,1728.91
+765,20170101,Pacific Asia,West Asia,Irak,45,24,14056.11
+766,20170101,Pacific Asia,West Asia,Israel,12,9,2029.57
+767,20170101,Pacific Asia,West Asia,Jordania,9,4,2158.7
+768,20170101,Pacific Asia,West Asia,Líbano,2,1,54.9
+769,20170101,Pacific Asia,West Asia,Qatar,5,3,1684.02
+770,20170101,Pacific Asia,West Asia,Turquía,161,88,39842.45
+771,20170101,Pacific Asia,West Asia,Yemen,4,1,482.89
+772,20170101,USCA,Canada,Canada,41,18,9102.04
+773,20170201,LATAM,Caribbean,Barbados,2,1,805.78
+774,20170201,LATAM,Caribbean,Cuba,111,56,23755.48
+775,20170201,LATAM,Caribbean,Guadalupe,3,1,682.87
+776,20170201,LATAM,Caribbean,Haití,16,11,4616.25
+777,20170201,LATAM,Caribbean,Jamaica,9,4,1062.33
+778,20170201,LATAM,Caribbean,Martinica,1,1,6.0
+779,20170201,LATAM,Caribbean,República Dominicana,115,68,32479.87
+780,20170201,LATAM,Caribbean,Trinidad y Tobago,5,2,640.27
+781,20170201,LATAM,Central America,Costa Rica,1,1,65.89
+782,20170201,LATAM,Central America,El Salvador,134,72,34213.47
+783,20170201,LATAM,Central America,Guatemala,84,45,20430.37
+784,20170201,LATAM,Central America,Honduras,94,50,33033.28
+785,20170201,LATAM,Central America,México,418,238,120058.57
+786,20170201,LATAM,Central America,Nicaragua,94,52,23001.88
+787,20170201,LATAM,Central America,Panamá,55,34,14071.2
+788,20170201,LATAM,South America,Argentina,74,37,20072.7
+789,20170201,LATAM,South America,Bolivia,12,9,4883.4
+790,20170201,LATAM,South America,Brasil,230,124,63584.59
+791,20170201,LATAM,South America,Chile,30,14,7531.83
+792,20170201,LATAM,South America,Colombia,68,39,16597.3
+793,20170201,LATAM,South America,Ecuador,10,5,2574.3
+794,20170201,LATAM,South America,Paraguay,7,0,1898.49
+795,20170201,LATAM,South America,Perú,13,5,3847.03
+796,20170201,LATAM,South America,Surinam,1,0,411.98
+797,20170201,LATAM,South America,Uruguay,4,1,1224.33
+798,20170201,LATAM,South America,Venezuela,23,9,4807.4
+799,20170301,LATAM,Caribbean,Barbados,6,2,1523.61
+800,20170301,LATAM,Caribbean,Cuba,147,68,32309.48
+801,20170301,LATAM,Caribbean,Guadalupe,2,1,555.98
+802,20170301,LATAM,Caribbean,Haití,8,5,2703.56
+803,20170301,LATAM,Caribbean,Jamaica,5,4,1340.51
+804,20170301,LATAM,Caribbean,Martinica,7,6,2068.3
+805,20170301,LATAM,Caribbean,República Dominicana,157,89,36435.21
+806,20170301,LATAM,Caribbean,Trinidad y Tobago,6,3,2755.58
+807,20170301,LATAM,Central America,Costa Rica,3,2,722.48
+808,20170301,LATAM,Central America,El Salvador,135,79,37268.69
+809,20170301,LATAM,Central America,Guatemala,70,42,20201.69
+810,20170301,LATAM,Central America,Honduras,118,53,38226.02
+811,20170301,LATAM,Central America,México,438,246,117397.08
+812,20170301,LATAM,Central America,Nicaragua,124,72,29983.89
+813,20170301,LATAM,Central America,Panamá,77,39,23288.02
+814,20170301,LATAM,South America,Argentina,76,43,17831.99
+815,20170301,LATAM,South America,Bolivia,3,0,17.74
+816,20170301,LATAM,South America,Brasil,224,130,54509.79
+817,20170301,LATAM,South America,Chile,20,13,4893.98
+818,20170301,LATAM,South America,Colombia,56,34,15303.68
+819,20170301,LATAM,South America,Ecuador,9,8,3002.67
+820,20170301,LATAM,South America,Guayana Francesa,2,0,208.05
+821,20170301,LATAM,South America,Guyana,3,2,618.58
+822,20170301,LATAM,South America,Perú,46,23,10543.89
+823,20170301,LATAM,South America,Uruguay,5,4,1129.64
+824,20170301,LATAM,South America,Venezuela,35,16,8880.35
+825,20170401,LATAM,Caribbean,Barbados,8,6,3431.62
+826,20170401,LATAM,Caribbean,Cuba,112,69,32003.65
+827,20170401,LATAM,Caribbean,Guadalupe,3,1,1075.85
+828,20170401,LATAM,Caribbean,Haití,19,9,5031.82
+829,20170401,LATAM,Caribbean,Jamaica,5,4,1448.93
+830,20170401,LATAM,Caribbean,Martinica,3,0,219.89
+831,20170401,LATAM,Caribbean,República Dominicana,118,60,27030.53
+832,20170401,LATAM,Caribbean,Trinidad y Tobago,8,3,2061.91
+833,20170401,LATAM,Central America,Costa Rica,1,1,102.8
+834,20170401,LATAM,Central America,El Salvador,141,90,38564.69
+835,20170401,LATAM,Central America,Guatemala,99,52,24976.09
+836,20170401,LATAM,Central America,Honduras,141,69,39873.08
+837,20170401,LATAM,Central America,México,468,235,119441.39
+838,20170401,LATAM,Central America,Nicaragua,113,68,26233.63
+839,20170401,LATAM,Central America,Panamá,75,32,20125.9
+840,20170401,LATAM,South America,Argentina,46,26,11878.7
+841,20170401,LATAM,South America,Bolivia,3,2,1159.06
+842,20170401,LATAM,South America,Brasil,238,123,57878.38
+843,20170401,LATAM,South America,Chile,9,6,1291.93
+844,20170401,LATAM,South America,Colombia,70,25,17209.11
+845,20170401,LATAM,South America,Ecuador,12,7,2509.17
+846,20170401,LATAM,South America,Paraguay,1,0,3.0
+847,20170401,LATAM,South America,Perú,19,9,3357.37
+848,20170401,LATAM,South America,Uruguay,1,1,256.3
+849,20170401,LATAM,South America,Venezuela,26,19,9577.05
+850,20170501,LATAM,Caribbean,Barbados,4,1,566.48
+851,20170501,LATAM,Caribbean,Cuba,120,60,30330.21
+852,20170501,LATAM,Caribbean,Haití,30,16,6632.57
+853,20170501,LATAM,Caribbean,Jamaica,4,1,422.58
+854,20170501,LATAM,Caribbean,Martinica,9,6,1619.71
+855,20170501,LATAM,Caribbean,República Dominicana,116,61,29219.81
+856,20170501,LATAM,Caribbean,Trinidad y Tobago,2,2,1555.12
+857,20170501,LATAM,Central America,Belice,2,1,709.33
+858,20170501,LATAM,Central America,El Salvador,111,53,29825.33
+859,20170501,LATAM,Central America,Guatemala,127,76,33881.2
+860,20170501,LATAM,Central America,Honduras,124,66,31215.77
+861,20170501,LATAM,Central America,México,503,286,134511.88
+862,20170501,LATAM,Central America,Nicaragua,88,47,22041.99
+863,20170501,LATAM,Central America,Panamá,68,38,16133.62
+864,20170501,LATAM,South America,Argentina,72,34,18978.68
+865,20170501,LATAM,South America,Bolivia,6,4,1489.83
+866,20170501,LATAM,South America,Brasil,229,125,67806.87
+867,20170501,LATAM,South America,Chile,24,15,7388.99
+868,20170501,LATAM,South America,Colombia,37,20,9745.45
+869,20170501,LATAM,South America,Ecuador,15,10,4029.85
+870,20170501,LATAM,South America,Paraguay,4,2,1472.22
+871,20170501,LATAM,South America,Perú,29,18,7072.7
+872,20170501,LATAM,South America,Uruguay,6,4,2649.77
+873,20170501,LATAM,South America,Venezuela,33,19,9508.05
+874,20170601,Europe,Northern Europe,Dinamarca,6,3,468.4
+875,20170601,Europe,Northern Europe,Finlandia,6,4,1509.86
+876,20170601,Europe,Northern Europe,Irlanda,1,0,303.08
+877,20170601,Europe,Northern Europe,Noruega,1,0,257.9
+878,20170601,Europe,Northern Europe,Reino Unido,119,60,31486.83
+879,20170601,Europe,Northern Europe,Suecia,16,7,4427.91
+880,20170601,Europe,Southern Europe,España,64,34,20361.84
+881,20170601,Europe,Southern Europe,Italia,56,36,11900.13
+882,20170601,Europe,Southern Europe,Portugal,7,4,3147.95
+883,20170601,Europe,Western Europe,Alemania,173,93,44622.21
+884,20170601,Europe,Western Europe,Austria,18,10,5289.65
+885,20170601,Europe,Western Europe,Bélgica,7,6,1531.21
+886,20170601,Europe,Western Europe,Francia,232,132,64061.97
+887,20170601,Europe,Western Europe,Países Bajos,27,14,11497.31
+888,20170601,Europe,Western Europe,Suiza,1,0,56.2
+889,20170601,LATAM,Caribbean,Cuba,42,15,8905.13
+890,20170601,LATAM,Caribbean,Haití,4,4,625.08
+891,20170601,LATAM,Caribbean,Jamaica,3,1,1129.0
+892,20170601,LATAM,Caribbean,República Dominicana,57,26,15263.87
+893,20170601,LATAM,Caribbean,Trinidad y Tobago,4,3,832.05
+894,20170601,LATAM,Central America,El Salvador,38,23,10299.0
+895,20170601,LATAM,Central America,Guatemala,37,26,8770.74
+896,20170601,LATAM,Central America,Honduras,64,34,22993.66
+897,20170601,LATAM,Central America,México,207,112,51267.37
+898,20170601,LATAM,Central America,Nicaragua,39,20,8031.48
+899,20170601,LATAM,Central America,Panamá,29,14,4809.55
+900,20170601,LATAM,South America,Argentina,16,6,3547.71
+901,20170601,LATAM,South America,Bolivia,6,3,1727.65
+902,20170601,LATAM,South America,Brasil,319,176,100699.57
+903,20170601,LATAM,South America,Chile,15,11,3684.72
+904,20170601,LATAM,South America,Colombia,37,20,10919.23
+905,20170601,LATAM,South America,Ecuador,1,0,302.0
+906,20170601,LATAM,South America,Perú,4,3,474.88
+907,20170601,LATAM,South America,Venezuela,20,11,2941.82
+908,20170701,Europe,Northern Europe,Dinamarca,14,9,3588.61
+909,20170701,Europe,Northern Europe,Finlandia,7,5,1076.16
+910,20170701,Europe,Northern Europe,Irlanda,11,8,3243.85
+911,20170701,Europe,Northern Europe,Noruega,11,2,3169.21
+912,20170701,Europe,Northern Europe,Reino Unido,291,152,81919.01
+913,20170701,Europe,Northern Europe,Suecia,25,10,8562.19
+914,20170701,Europe,Southern Europe,Chipre,2,1,1054.44
+915,20170701,Europe,Southern Europe,España,159,80,44734.49
+916,20170701,Europe,Southern Europe,Italia,225,133,57077.93
+917,20170701,Europe,Southern Europe,Portugal,13,5,4209.43
+918,20170701,Europe,Western Europe,Alemania,343,200,88060.68
+919,20170701,Europe,Western Europe,Austria,38,21,9140.29
+920,20170701,Europe,Western Europe,Bélgica,26,12,7786.98
+921,20170701,Europe,Western Europe,Francia,519,277,141872.52
+922,20170701,Europe,Western Europe,Países Bajos,77,44,15829.67
+923,20170701,Europe,Western Europe,Suiza,15,7,2618.56
+924,20170801,Europe,Northern Europe,Dinamarca,8,2,1678.03
+925,20170801,Europe,Northern Europe,Finlandia,14,8,3270.17
+926,20170801,Europe,Northern Europe,Irlanda,19,13,6665.41
+927,20170801,Europe,Northern Europe,Noruega,15,8,5441.84
+928,20170801,Europe,Northern Europe,Reino Unido,285,153,72154.09
+929,20170801,Europe,Northern Europe,Suecia,48,28,14110.52
+930,20170801,Europe,Southern Europe,España,152,89,38217.1
+931,20170801,Europe,Southern Europe,Italia,171,87,43332.75
+932,20170801,Europe,Southern Europe,Portugal,16,7,5059.2
+933,20170801,Europe,Western Europe,Alemania,410,221,110385.03
+934,20170801,Europe,Western Europe,Austria,56,34,14516.0
+935,20170801,Europe,Western Europe,Bélgica,32,17,9348.86
+936,20170801,Europe,Western Europe,Francia,444,267,118017.51
+937,20170801,Europe,Western Europe,Países Bajos,93,42,22550.49
+938,20170801,Europe,Western Europe,Suiza,5,5,518.98
+939,20170901,Europe,Northern Europe,Dinamarca,17,7,3801.46
+940,20170901,Europe,Northern Europe,Finlandia,11,5,3713.75
+941,20170901,Europe,Northern Europe,Irlanda,14,9,4237.66
+942,20170901,Europe,Northern Europe,Noruega,11,6,2938.15
+943,20170901,Europe,Northern Europe,Reino Unido,277,159,76699.52
+944,20170901,Europe,Northern Europe,Suecia,35,19,11393.68
+945,20170901,Europe,Southern Europe,España,142,72,38125.75
+946,20170901,Europe,Southern Europe,Grecia,3,1,1064.76
+947,20170901,Europe,Southern Europe,Italia,201,116,60912.46
+948,20170901,Europe,Southern Europe,Portugal,14,8,3587.05
+949,20170901,Europe,Western Europe,Alemania,337,186,98385.85
+950,20170901,Europe,Western Europe,Austria,52,33,15278.61
+951,20170901,Europe,Western Europe,Bélgica,19,9,6652.9
+952,20170901,Europe,Western Europe,Francia,504,260,128194.23
+953,20170901,Europe,Western Europe,Luxemburgo,2,2,408.28
+954,20170901,Europe,Western Europe,Países Bajos,60,37,12081.25
+955,20170901,Europe,Western Europe,Suiza,24,12,7283.02
+956,20171001,Europe,Northern Europe,Dinamarca,12,8,1530.0
+957,20171001,Europe,Northern Europe,Finlandia,8,3,3672.53
+958,20171001,Europe,Northern Europe,Irlanda,28,15,14048.52
+959,20171001,Europe,Northern Europe,Noruega,17,10,67.84
+960,20171001,Europe,Northern Europe,Reino Unido,323,176,87029.62
+961,20171001,Europe,Northern Europe,Suecia,46,23,9144.18
+962,20171001,Europe,Southern Europe,España,169,85,55441.55
+963,20171001,Europe,Southern Europe,Grecia,3,2,13.56
+964,20171001,Europe,Southern Europe,Italia,239,118,50876.6
+965,20171001,Europe,Southern Europe,Portugal,11,6,6027.85
+966,20171001,Europe,Western Europe,Alemania,403,222,115493.33
+967,20171001,Europe,Western Europe,Austria,53,28,9473.6
+968,20171001,Europe,Western Europe,Bélgica,36,25,16589.75
+969,20171001,Europe,Western Europe,Francia,637,353,148982.6
+970,20171001,Europe,Western Europe,Países Bajos,98,54,28782.73
+971,20171001,Europe,Western Europe,Suiza,18,9,1605.59
+972,20171101,Europe,Northern Europe,Finlandia,8,5,932.82
+973,20171101,Europe,Northern Europe,Irlanda,21,12,1878.29
+974,20171101,Europe,Northern Europe,Noruega,2,2,922.96
+975,20171101,Europe,Northern Europe,Reino Unido,120,59,19544.01
+976,20171101,Europe,Northern Europe,Suecia,17,7,5090.57
+977,20171101,Europe,Southern Europe,España,76,44,11188.43
+978,20171101,Europe,Southern Europe,Italia,66,39,9788.95
+979,20171101,Europe,Southern Europe,Portugal,2,1,5.06
+980,20171101,Europe,Western Europe,Alemania,142,73,20980.03
+981,20171101,Europe,Western Europe,Austria,17,10,951.16
+982,20171101,Europe,Western Europe,Bélgica,11,5,485.0
+983,20171101,Europe,Western Europe,Francia,171,109,32970.17
+984,20171101,Europe,Western Europe,Países Bajos,25,13,968.73
+985,20171101,Europe,Western Europe,Suiza,4,1,1845.92
+986,20171101,Pacific Asia,Eastern Asia,China,292,156,1279.45
+987,20171101,Pacific Asia,Eastern Asia,Corea del Sur,40,24,152.55
+988,20171101,Pacific Asia,Eastern Asia,Hong Kong,7,2,30.09
+989,20171101,Pacific Asia,Eastern Asia,Japón,38,21,127.42
+990,20171101,Pacific Asia,Oceania,Australia,370,204,1402.72
+991,20171101,Pacific Asia,Oceania,Papúa Nueva Guinea,1,1,2.61
+992,20171101,Pacific Asia,South Asia,Afganistán,5,4,18.8
+993,20171101,Pacific Asia,South Asia,Bangladés,17,8,87.63
+994,20171101,Pacific Asia,South Asia,India,191,109,639.3
+995,20171101,Pacific Asia,South Asia,Nepal,9,4,28.63
+996,20171101,Pacific Asia,South Asia,Pakistán,33,16,115.37
+997,20171101,Pacific Asia,South Asia,Sri Lanka,1,1,2.93
+998,20171101,Pacific Asia,Southeast Asia,Camboya,6,3,12.54
+999,20171101,Pacific Asia,Southeast Asia,Filipinas,104,63,391.48
+1000,20171101,Pacific Asia,Southeast Asia,Indonesia,146,75,542.23
+1001,20171101,Pacific Asia,Southeast Asia,Malasia,24,12,66.04
+1002,20171101,Pacific Asia,Southeast Asia,Myanmar (Birmania),16,7,53.07
+1003,20171101,Pacific Asia,Southeast Asia,Singapur,20,14,56.2
+1004,20171101,Pacific Asia,Southeast Asia,Tailandia,36,19,143.08
+1005,20171101,Pacific Asia,Southeast Asia,Vietnam,17,9,65.48
+1006,20171201,Pacific Asia,Eastern Asia,China,376,211,67645.98
+1007,20171201,Pacific Asia,Eastern Asia,Corea del Sur,44,26,9478.58
+1008,20171201,Pacific Asia,Eastern Asia,Hong Kong,2,2,3.31
+1009,20171201,Pacific Asia,Eastern Asia,Japón,57,23,10258.17
+1010,20171201,Pacific Asia,Eastern Asia,Mongolia,1,1,327.75
+1011,20171201,Pacific Asia,Eastern Asia,Taiwán,2,1,922.96
+1012,20171201,Pacific Asia,Oceania,Australia,511,271,54107.95
+1013,20171201,Pacific Asia,Oceania,Papúa Nueva Guinea,1,1,1.64
+1014,20171201,Pacific Asia,South Asia,Afganistán,6,4,7539.75
+1015,20171201,Pacific Asia,South Asia,Bangladés,27,18,7702.17
+1016,20171201,Pacific Asia,South Asia,Bután,1,1,39.75
+1017,20171201,Pacific Asia,South Asia,India,293,170,39449.42
+1018,20171201,Pacific Asia,South Asia,Nepal,3,0,44.07
+1019,20171201,Pacific Asia,South Asia,Pakistán,67,35,7182.28
+1020,20171201,Pacific Asia,South Asia,Sri Lanka,3,2,119.25
+1021,20171201,Pacific Asia,Southeast Asia,Camboya,3,2,465.65
+1022,20171201,Pacific Asia,Southeast Asia,Filipinas,164,91,18308.42
+1023,20171201,Pacific Asia,Southeast Asia,Indonesia,333,184,40452.62
+1024,20171201,Pacific Asia,Southeast Asia,Malasia,19,11,906.04
+1025,20171201,Pacific Asia,Southeast Asia,Myanmar (Birmania),43,21,5509.9
+1026,20171201,Pacific Asia,Southeast Asia,Singapur,54,31,4914.12
+1027,20171201,Pacific Asia,Southeast Asia,Tailandia,67,38,17858.78
+1028,20171201,Pacific Asia,Southeast Asia,Vietnam,47,28,22271.22
+1029,20180101,Pacific Asia,Eastern Asia,China,361,209,22366.8
+1030,20180101,Pacific Asia,Eastern Asia,Corea del Sur,45,24,1480.96
+1031,20180101,Pacific Asia,Eastern Asia,Hong Kong,9,2,12.39
+1032,20180101,Pacific Asia,Eastern Asia,Japón,42,25,1124.33
+1033,20180101,Pacific Asia,Oceania,Australia,543,307,26250.15
+1034,20180101,Pacific Asia,Oceania,Papúa Nueva Guinea,10,8,29.23
+1035,20180101,Pacific Asia,South Asia,Afganistán,16,7,1361.96
+1036,20180101,Pacific Asia,South Asia,Bangladés,22,12,941.61
+1037,20180101,Pacific Asia,South Asia,India,375,210,19863.63
+1038,20180101,Pacific Asia,South Asia,Pakistán,49,25,1506.07
+1039,20180101,Pacific Asia,South Asia,Sri Lanka,1,1,5.33
+1040,20180101,Pacific Asia,Southeast Asia,Camboya,17,9,620.74
+1041,20180101,Pacific Asia,Southeast Asia,Filipinas,123,63,3241.94
+1042,20180101,Pacific Asia,Southeast Asia,Indonesia,286,167,11105.48
+1043,20180101,Pacific Asia,Southeast Asia,Laos,2,2,2.31
+1044,20180101,Pacific Asia,Southeast Asia,Malasia,59,37,1570.51
+1045,20180101,Pacific Asia,Southeast Asia,Myanmar (Birmania),23,12,464.42
+1046,20180101,Pacific Asia,Southeast Asia,Singapur,34,21,1906.88
+1047,20180101,Pacific Asia,Southeast Asia,Tailandia,50,24,2086.05
+1048,20180101,Pacific Asia,Southeast Asia,Vietnam,56,30,2324.15

@@ -1,0 +1,168 @@
+market,order_region,order_country,total,late,on_time,otd_pct
+Europe,Western Europe,Francia,4866,7341,-2475,-50.86
+LATAM,Central America,México,4395,7246,-2851,-64.87
+Pacific Asia,Oceania,Australia,3798,4613,-815,-21.46
+Europe,Western Europe,Alemania,3518,5383,-1865,-53.01
+Europe,Northern Europe,Reino Unido,2785,3903,-1118,-40.14
+USCA,West of USA ,Estados Unidos,2667,4313,-1646,-61.72
+LATAM,South America,Brasil,2650,4331,-1681,-63.43
+Pacific Asia,Eastern Asia,China,2616,3123,-507,-19.38
+USCA,East of USA,Estados Unidos,2323,3849,-1526,-65.69
+Pacific Asia,South Asia,India,2152,2684,-532,-24.72
+USCA,US Center ,Estados Unidos,1935,3252,-1317,-68.06
+Pacific Asia,Southeast Asia,Indonesia,1920,2328,-408,-21.25
+Europe,Southern Europe,Italia,1880,2672,-792,-42.13
+Europe,Southern Europe,España,1462,2154,-692,-47.33
+USCA,South of  USA ,Estados Unidos,1345,2256,-911,-67.73
+LATAM,Caribbean,República Dominicana,1242,2020,-778,-62.64
+LATAM,Central America,El Salvador,1238,2091,-853,-68.9
+LATAM,Caribbean,Cuba,1191,1798,-607,-50.97
+LATAM,Central America,Honduras,1178,1919,-741,-62.9
+Pacific Asia,West Asia,Turquía,1140,1894,-754,-66.14
+LATAM,Central America,Nicaragua,1010,1716,-706,-69.9
+Pacific Asia,Southeast Asia,Filipinas,955,1162,-207,-21.68
+LATAM,Central America,Guatemala,904,1529,-625,-69.14
+Africa,West Africa,Nigeria,765,1225,-460,-60.13
+Europe,Western Europe,Países Bajos,736,1053,-317,-43.07
+LATAM,Central America,Panamá,656,984,-328,-50.0
+LATAM,South America,Argentina,642,999,-357,-55.61
+LATAM,South America,Colombia,607,908,-301,-49.59
+Pacific Asia,Oceania,Nueva Zelanda,536,836,-300,-55.97
+Europe,Western Europe,Austria,505,806,-301,-59.6
+Pacific Asia,South Asia,Irán,498,797,-299,-60.04
+Pacific Asia,Southeast Asia,Tailandia,403,517,-114,-28.29
+Africa,North Africa,Egipto,396,667,-271,-68.43
+Africa,Southern Africa,SudAfrica,380,578,-198,-52.11
+Africa,North Africa,Marruecos,374,618,-244,-65.24
+Pacific Asia,South Asia,Pakistán,362,438,-76,-20.99
+Europe,Northern Europe,Suecia,354,544,-190,-53.67
+Pacific Asia,Eastern Asia,Japón,349,392,-43,-12.32
+Pacific Asia,Southeast Asia,Vietnam,335,394,-59,-17.61
+Africa,Central Africa,República Democrática del Congo,329,604,-275,-83.59
+Europe,Eastern Europe,Ucrania,323,527,-204,-63.16
+Europe,Eastern Europe,Rusia,322,561,-239,-74.22
+LATAM,South America,Venezuela,319,541,-222,-69.59
+Pacific Asia,West Asia,Irak,318,488,-170,-53.46
+USCA,Canada,Canada,309,468,-159,-51.46
+Pacific Asia,West Asia,Arabia Saudí,301,496,-195,-64.78
+Pacific Asia,Eastern Asia,Corea del Sur,275,351,-76,-27.64
+LATAM,South America,Perú,272,439,-167,-61.4
+Pacific Asia,Southeast Asia,Malasia,255,333,-78,-30.59
+Europe,Western Europe,Bélgica,249,371,-122,-49.0
+LATAM,South America,Chile,242,444,-202,-83.47
+Pacific Asia,Southeast Asia,Singapur,226,243,-17,-7.52
+Europe,Eastern Europe,Polonia,215,357,-142,-66.05
+Pacific Asia,South Asia,Bangladés,207,274,-67,-32.37
+Pacific Asia,Southeast Asia,Myanmar (Birmania),193,222,-29,-15.03
+Europe,Northern Europe,Irlanda,187,298,-111,-59.36
+LATAM,Caribbean,Haití,174,289,-115,-66.09
+Africa,North Africa,Argelia,165,274,-109,-66.06
+Europe,Eastern Europe,Rumania,148,263,-115,-77.7
+Europe,Western Europe,Suiza,132,176,-44,-33.33
+Africa,East Africa,Tanzania,127,210,-83,-65.35
+Europe,Southern Europe,Portugal,120,169,-49,-40.83
+Europe,Northern Europe,Noruega,120,178,-58,-48.33
+Europe,Northern Europe,Dinamarca,110,128,-18,-16.36
+Europe,Northern Europe,Finlandia,109,139,-30,-27.52
+Africa,Central Africa,Angola,103,183,-80,-77.67
+LATAM,South America,Ecuador,97,197,-100,-103.09
+Africa,Central Africa,Camerún,97,121,-24,-24.74
+Pacific Asia,Central Asia,Kazajistán,91,158,-67,-73.63
+Pacific Asia,West Asia,Israel,89,156,-67,-75.28
+Africa,West Africa,Senegal,88,116,-28,-31.82
+Africa,West Africa,Costa de Marfil,87,156,-69,-79.31
+Africa,West Africa,Ghana,87,160,-73,-83.91
+Africa,East Africa,Zambia,86,149,-63,-73.26
+Africa,North Africa,Sudán,84,126,-42,-50.0
+Africa,East Africa,Kenia,82,116,-34,-41.46
+Africa,East Africa,Mozambique,75,156,-81,-108.0
+Pacific Asia,South Asia,Afganistán,73,93,-20,-27.4
+LATAM,South America,Bolivia,73,126,-53,-72.6
+Europe,Eastern Europe,Bielorrusia,68,107,-39,-57.35
+Pacific Asia,Southeast Asia,Camboya,66,92,-26,-39.39
+Europe,Eastern Europe,República Checa,66,100,-34,-51.52
+Africa,East Africa,Zimbabue,64,106,-42,-65.62
+Europe,Eastern Europe,Bulgaria,59,85,-26,-44.07
+Europe,Eastern Europe,Hungría,54,112,-58,-107.41
+LATAM,Caribbean,Jamaica,54,85,-31,-57.41
+Africa,East Africa,Madagascar,50,74,-24,-48.0
+Africa,East Africa,Somalia,47,90,-43,-91.49
+LATAM,Caribbean,Martinica,45,63,-18,-40.0
+LATAM,Caribbean,Trinidad y Tobago,45,81,-36,-80.0
+LATAM,Caribbean,Barbados,42,65,-23,-54.76
+LATAM,South America,Uruguay,42,78,-36,-85.71
+Europe,Northern Europe,Lituania,41,74,-33,-80.49
+Africa,West Africa,Togo,40,45,-5,-12.5
+Pacific Asia,Central Asia,Uzbekistán,38,70,-32,-84.21
+Pacific Asia,Eastern Asia,Hong Kong,37,27,10,27.03
+Pacific Asia,West Asia,Jordania,36,56,-20,-55.56
+Africa,West Africa,Mali,36,60,-24,-66.67
+Pacific Asia,Central Asia,Kirguistán,34,38,-4,-11.76
+Africa,West Africa,Níger,33,69,-36,-109.09
+Africa,North Africa,Libia,33,49,-16,-48.48
+Africa,East Africa,Uganda,31,57,-26,-83.87
+Africa,West Africa,Benín,31,39,-8,-25.81
+Pacific Asia,West Asia,Georgia,30,64,-34,-113.33
+Pacific Asia,South Asia,Nepal,30,48,-18,-60.0
+Africa,East Africa,Ruanda,30,41,-11,-36.67
+Europe,Eastern Europe,Moldavia,28,54,-26,-92.86
+Pacific Asia,Eastern Asia,Mongolia,28,52,-24,-85.71
+Pacific Asia,Oceania,Papúa Nueva Guinea,28,33,-5,-17.86
+Pacific Asia,West Asia,Yemen,27,42,-15,-55.56
+Europe,Southern Europe,Croacia,27,51,-24,-88.89
+LATAM,South America,Paraguay,24,30,-6,-25.0
+Pacific Asia,West Asia,Siria,23,34,-11,-47.83
+Pacific Asia,West Asia,Azerbaiyán,20,39,-19,-95.0
+Pacific Asia,Central Asia,Turkmenistán,18,37,-19,-105.56
+Europe,Southern Europe,Bosnia y Herzegovina,16,31,-15,-93.75
+Pacific Asia,Eastern Asia,Taiwán,13,10,3,23.08
+Europe,Southern Europe,Albania,13,22,-9,-69.23
+LATAM,Caribbean,Guadalupe,13,14,-1,-7.69
+Pacific Asia,West Asia,Qatar,13,22,-9,-69.23
+Africa,West Africa,Guinea,13,19,-6,-46.15
+Africa,Central Africa,Gabón,12,35,-23,-191.67
+Africa,West Africa,Liberia,12,14,-2,-16.67
+Africa,North Africa,Túnez,12,28,-16,-133.33
+Pacific Asia,West Asia,Emiratos Árabes Unidos,11,20,-9,-81.82
+Europe,Southern Europe,Grecia,11,11,0,0.0
+LATAM,Central America,Costa Rica,11,25,-14,-127.27
+Africa,West Africa,Sierra Leona,11,19,-8,-72.73
+Pacific Asia,South Asia,Sri Lanka,11,11,0,0.0
+Africa,East Africa,Yibuti,10,21,-11,-110.0
+Europe,Northern Europe,Estonia,10,28,-18,-180.0
+Pacific Asia,West Asia,Líbano,9,6,3,33.33
+Africa,West Africa,Guinea-Bissau,9,15,-6,-66.67
+Europe,Eastern Europe,Eslovaquia,8,16,-8,-100.0
+Africa,Central Africa,República Centroafricana,7,15,-8,-114.29
+Africa,East Africa,Etiopía,7,9,-2,-28.57
+LATAM,South America,Guyana,6,15,-9,-150.0
+Africa,Southern Africa,Lesoto,6,10,-4,-66.67
+Africa,Southern Africa,Namibia,6,15,-9,-150.0
+Africa,West Africa,Mauritania,6,8,-2,-33.33
+Africa,Central Africa,República del Congo,5,12,-7,-140.0
+Europe,Southern Europe,Chipre,4,8,-4,-100.0
+Africa,Southern Africa,Botsuana,4,9,-5,-125.0
+LATAM,Central America,Belice,4,8,-4,-100.0
+Europe,Southern Europe,Montenegro,4,5,-1,-25.0
+Europe,Western Europe,Luxemburgo,4,10,-6,-150.0
+Pacific Asia,Central Asia,Tayikistán,3,3,0,0.0
+Europe,Southern Europe,Eslovenia,3,5,-2,-66.67
+Pacific Asia,Southeast Asia,Laos,3,6,-3,-100.0
+Africa,West Africa,Burkina Faso,3,1,2,66.67
+Europe,Southern Europe,Macedonia,3,1,2,66.67
+LATAM,South America,Guayana Francesa,3,3,0,0.0
+LATAM,South America,Surinam,2,0,2,100.0
+Pacific Asia,West Asia,Omán,2,0,2,100.0
+Africa,Southern Africa,Suazilandia,2,5,-3,-150.0
+Africa,Central Africa,Guinea Ecuatorial,2,2,0,0.0
+Africa,East Africa,Sudán del Sur,2,5,-3,-150.0
+Pacific Asia,South Asia,Bután,2,5,-3,-150.0
+Africa,Central Africa,Chad,1,0,1,100.0
+Africa,East Africa,Burundi,1,0,1,100.0
+Africa,East Africa,Eritrea,1,2,-1,-100.0
+Europe,Eastern Europe,Serbia,1,0,1,100.0
+Africa,West Africa,República de Gambia,1,5,-4,-400.0
+Africa,West Africa,Sáhara Occidental,1,2,-1,-100.0
+Pacific Asia,West Asia,Armenia,1,5,-4,-400.0
+Pacific Asia,West Asia,Baréin,1,0,1,100.0
+Pacific Asia,West Asia,Kuwait,1,0,1,100.0

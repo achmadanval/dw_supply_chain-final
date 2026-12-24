@@ -1,0 +1,14 @@
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Berkas sementara Pentaho / Power BI / Office
+*.tmp
+*.log
+~$*
+*.pbix~

@@ -1,0 +1,15 @@
+,value
+total_item_rows,180519
+total_orders,65752
+total_customers,20652
+total_products,118
+period_start,2015-01-01
+period_end,2018-01-31
+total_item_sales_usd,15983922.9
+total_net_profit_usd,845770.15
+overall_otd_pct,45.18
+on_time_orders,29704
+late_orders,36048
+avg_shipping_delay_days,0.5667
+complete_order_share_pct,33.03
+avg_monthly_net_profit_usd,22859.0
